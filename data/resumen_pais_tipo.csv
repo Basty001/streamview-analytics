@@ -1,0 +1,275 @@
+pais,tipo,titulos,evaluables,alto_potencial,alta_nota_baja_pop,tasa_alto_potencial_evaluables_pct,muestra_suficiente
+United States,Película,5421,4585,1476,721,32.2,Sí
+Coproducción internacional,Película,4058,3583,1187,780,33.1,Sí
+France,Película,612,550,64,148,11.6,Sí
+Japan,Película,845,484,291,135,60.1,Sí
+United Kingdom,Película,581,447,75,129,16.8,Sí
+South Korea,Película,789,305,164,107,53.8,Sí
+Canada,Película,348,276,28,56,10.1,Sí
+India,Película,419,271,53,133,19.6,Sí
+Italy,Película,234,214,22,49,10.3,Sí
+Spain,Película,260,199,51,45,25.6,Sí
+Germany,Película,179,141,30,53,21.3,Sí
+China,Película,207,118,45,37,38.1,Sí
+Russia,Película,163,111,30,31,27.0,Sí
+Mexico,Película,132,102,36,51,35.3,Sí
+Australia,Película,133,99,13,28,13.1,Sí
+Sin información,Película,466,88,12,35,13.6,Sí
+Brazil,Película,109,80,13,40,16.2,Sí
+Poland,Película,73,56,10,18,17.9,Sí
+Turkey,Película,67,44,12,16,27.3,No
+Norway,Película,49,38,17,6,44.7,No
+Netherlands,Película,44,32,6,6,18.8,No
+Argentina,Película,46,31,5,15,16.1,No
+Sweden,Película,48,30,6,3,20.0,No
+Thailand,Película,58,27,10,6,37.0,No
+Hong Kong,Película,56,26,2,13,7.7,No
+Denmark,Película,45,25,7,9,28.0,No
+Indonesia,Película,67,16,5,4,31.2,No
+Ireland,Película,24,16,3,3,18.8,No
+Belgium,Película,31,15,1,8,6.7,No
+Chile,Película,21,15,2,3,13.3,No
+South Africa,Película,21,15,2,1,13.3,No
+Taiwan,Película,29,13,6,3,46.2,No
+New Zealand,Película,18,12,0,4,0.0,No
+Colombia,Película,17,8,3,4,37.5,No
+Finland,Película,15,7,0,1,0.0,No
+Hungary,Película,12,7,0,6,0.0,No
+Austria,Película,8,6,1,2,16.7,No
+Iceland,Película,6,6,0,2,0.0,No
+Iran,Película,7,6,0,6,0.0,No
+Israel,Película,11,6,0,5,0.0,No
+Switzerland,Película,7,6,1,3,16.7,No
+Greece,Película,6,5,1,2,20.0,No
+Ukraine,Película,7,5,4,1,80.0,No
+Nigeria,Película,7,4,2,1,50.0,No
+Philippines,Película,124,4,0,2,0.0,No
+Romania,Película,4,4,1,2,25.0,No
+Venezuela,Película,5,4,0,4,0.0,No
+Vietnam,Película,9,4,1,2,25.0,No
+Latvia,Película,4,3,1,1,33.3,No
+Malaysia,Película,7,3,1,1,33.3,No
+Serbia,Película,5,3,0,1,0.0,No
+Uruguay,Película,3,3,0,1,0.0,No
+Bulgaria,Película,2,2,1,1,50.0,No
+Dominican Republic,Película,8,2,1,1,50.0,No
+Egypt,Película,7,2,0,2,0.0,No
+Kazakhstan,Película,4,2,2,0,100.0,No
+Paraguay,Película,2,2,0,2,0.0,No
+Puerto Rico,Película,4,2,0,2,0.0,No
+Bolivia,Película,1,1,1,0,100.0,No
+Cuba,Película,1,1,0,1,0.0,No
+Czech Republic,Película,4,1,1,0,100.0,No
+Estonia,Película,2,1,0,1,0.0,No
+Georgia,Película,2,1,0,0,0.0,No
+Guatemala,Película,1,1,0,1,0.0,No
+Macedonia,Película,1,1,0,1,0.0,No
+Mauritius,Película,1,1,0,1,0.0,No
+Mongolia,Película,5,1,1,0,100.0,No
+Peru,Película,6,1,1,0,100.0,No
+Portugal,Película,2,1,0,0,0.0,No
+Saudi Arabia,Película,2,1,1,0,100.0,No
+St. Kitts and Nevis,Película,1,1,0,0,0.0,No
+Uganda,Película,1,1,0,1,0.0,No
+United Arab Emirates,Película,3,1,0,1,0.0,No
+Bangladesh,Película,3,0,0,0,,No
+Cambodia,Película,1,0,0,0,,No
+Cameroon,Película,1,0,0,0,,No
+Ethiopia,Película,2,0,0,0,,No
+Greenland,Película,1,0,0,0,,No
+Kyrgyz Republic,Película,2,0,0,0,,No
+Lithuania,Película,1,0,0,0,,No
+Nepal,Película,2,0,0,0,,No
+Pakistan,Película,2,0,0,0,,No
+Palestinian Territory,Película,1,0,0,0,,No
+Slovakia,Película,1,0,0,0,,No
+Sri Lanka,Película,4,0,0,0,,No
+Tunisia,Película,1,0,0,0,,No
+United States Minor Outlying Islands,Película,1,0,0,0,,No
+United States,Serie,2339,1203,338,130,28.1,Sí
+Coproducción internacional,Serie,1306,551,167,84,30.3,Sí
+Japan,Serie,1740,524,171,214,32.6,Sí
+South Korea,Serie,1210,247,85,109,34.4,Sí
+United Kingdom,Serie,524,163,33,26,20.2,Sí
+Mexico,Serie,206,96,37,11,38.5,Sí
+Sin información,Serie,1795,67,14,8,20.9,Sí
+Spain,Serie,210,54,12,15,22.2,Sí
+Canada,Serie,389,35,9,3,25.7,No
+Turkey,Serie,280,35,18,5,51.4,No
+Colombia,Serie,59,29,12,6,41.4,No
+France,Serie,243,25,6,1,24.0,No
+China,Serie,1797,24,16,6,66.7,No
+Germany,Serie,375,23,4,6,17.4,No
+Brazil,Serie,218,19,6,4,31.6,No
+Australia,Serie,88,15,6,2,40.0,No
+India,Serie,352,15,2,5,13.3,No
+Russia,Serie,194,14,3,6,21.4,No
+Italy,Serie,96,11,2,1,18.2,No
+Argentina,Serie,53,8,4,3,50.0,No
+Norway,Serie,70,8,1,0,12.5,No
+Sweden,Serie,76,7,1,1,14.3,No
+Denmark,Serie,70,6,0,1,0.0,No
+Thailand,Serie,198,6,3,2,50.0,No
+Belgium,Serie,84,4,0,0,0.0,No
+Chile,Serie,106,3,1,1,33.3,No
+Ireland,Serie,10,3,1,0,33.3,No
+Philippines,Serie,386,3,1,0,33.3,No
+Poland,Serie,97,3,0,0,0.0,No
+Taiwan,Serie,115,3,0,2,0.0,No
+South Africa,Serie,41,2,0,1,0.0,No
+Iceland,Serie,1,1,0,0,0.0,No
+Jordan,Serie,2,1,0,0,0.0,No
+Luxembourg,Serie,2,1,0,0,0.0,No
+New Zealand,Serie,13,1,0,0,0.0,No
+Portugal,Serie,77,1,0,0,0.0,No
+Ukraine,Serie,25,1,0,0,0.0,No
+Algeria,Serie,1,0,0,0,,No
+Austria,Serie,27,0,0,0,,No
+Azerbaijan,Serie,1,0,0,0,,No
+Bangladesh,Serie,2,0,0,0,,No
+Bosnia and Herzegovina,Serie,2,0,0,0,,No
+Bulgaria,Serie,12,0,0,0,,No
+Cameroon,Serie,3,0,0,0,,No
+Croatia,Serie,12,0,0,0,,No
+Cuba,Serie,1,0,0,0,,No
+Cyprus,Serie,2,0,0,0,,No
+Czech Republic,Serie,71,0,0,0,,No
+Egypt,Serie,195,0,0,0,,No
+Estonia,Serie,4,0,0,0,,No
+Finland,Serie,29,0,0,0,,No
+Georgia,Serie,5,0,0,0,,No
+Greece,Serie,52,0,0,0,,No
+Hong Kong,Serie,191,0,0,0,,No
+Hungary,Serie,24,0,0,0,,No
+Indonesia,Serie,13,0,0,0,,No
+Iran,Serie,17,0,0,0,,No
+Iraq,Serie,12,0,0,0,,No
+Israel,Serie,54,0,0,0,,No
+Kazakhstan,Serie,3,0,0,0,,No
+Kuwait,Serie,7,0,0,0,,No
+Latvia,Serie,2,0,0,0,,No
+Lebanon,Serie,17,0,0,0,,No
+Lithuania,Serie,9,0,0,0,,No
+Macedonia,Serie,1,0,0,0,,No
+Malaysia,Serie,29,0,0,0,,No
+Malta,Serie,1,0,0,0,,No
+Morocco,Serie,4,0,0,0,,No
+Netherlands,Serie,110,0,0,0,,No
+Nigeria,Serie,1,0,0,0,,No
+Pakistan,Serie,63,0,0,0,,No
+Peru,Serie,10,0,0,0,,No
+Romania,Serie,21,0,0,0,,No
+Saudi Arabia,Serie,10,0,0,0,,No
+Serbia,Serie,21,0,0,0,,No
+Singapore,Serie,19,0,0,0,,No
+Slovakia,Serie,21,0,0,0,,No
+Slovenia,Serie,4,0,0,0,,No
+Switzerland,Serie,10,0,0,0,,No
+Syrian Arab Republic,Serie,20,0,0,0,,No
+Tunisia,Serie,2,0,0,0,,No
+United Arab Emirates,Serie,6,0,0,0,,No
+Uruguay,Serie,1,0,0,0,,No
+Venezuela,Serie,12,0,0,0,,No
+Vietnam,Serie,10,0,0,0,,No
+United States,Total,7760,5788,1814,851,31.3,Sí
+Coproducción internacional,Total,5364,4134,1354,864,32.8,Sí
+Japan,Total,2585,1008,462,349,45.8,Sí
+United Kingdom,Total,1105,610,108,155,17.7,Sí
+France,Total,855,575,70,149,12.2,Sí
+South Korea,Total,1999,552,249,216,45.1,Sí
+Canada,Total,737,311,37,59,11.9,Sí
+India,Total,771,286,55,138,19.2,Sí
+Spain,Total,470,253,63,60,24.9,Sí
+Italy,Total,330,225,24,50,10.7,Sí
+Mexico,Total,338,198,73,62,36.9,Sí
+Germany,Total,554,164,34,59,20.7,Sí
+Sin información,Total,2261,155,26,43,16.8,Sí
+China,Total,2004,142,61,43,43.0,Sí
+Russia,Total,357,125,33,37,26.4,Sí
+Australia,Total,221,114,19,30,16.7,Sí
+Brazil,Total,327,99,19,44,19.2,Sí
+Turkey,Total,347,79,30,21,38.0,Sí
+Poland,Total,170,59,10,18,16.9,Sí
+Norway,Total,119,46,18,6,39.1,No
+Argentina,Total,99,39,9,18,23.1,No
+Colombia,Total,76,37,15,10,40.5,No
+Sweden,Total,124,37,7,4,18.9,No
+Thailand,Total,256,33,13,8,39.4,No
+Netherlands,Total,154,32,6,6,18.8,No
+Denmark,Total,115,31,7,10,22.6,No
+Hong Kong,Total,247,26,2,13,7.7,No
+Belgium,Total,115,19,1,8,5.3,No
+Ireland,Total,34,19,4,3,21.1,No
+Chile,Total,127,18,3,4,16.7,No
+South Africa,Total,62,17,2,2,11.8,No
+Indonesia,Total,80,16,5,4,31.2,No
+Taiwan,Total,144,16,6,5,37.5,No
+New Zealand,Total,31,13,0,4,0.0,No
+Finland,Total,44,7,0,1,0.0,No
+Hungary,Total,36,7,0,6,0.0,No
+Iceland,Total,7,7,0,2,0.0,No
+Philippines,Total,510,7,1,2,14.3,No
+Austria,Total,35,6,1,2,16.7,No
+Iran,Total,24,6,0,6,0.0,No
+Israel,Total,65,6,0,5,0.0,No
+Switzerland,Total,17,6,1,3,16.7,No
+Ukraine,Total,32,6,4,1,66.7,No
+Greece,Total,58,5,1,2,20.0,No
+Nigeria,Total,8,4,2,1,50.0,No
+Romania,Total,25,4,1,2,25.0,No
+Venezuela,Total,17,4,0,4,0.0,No
+Vietnam,Total,19,4,1,2,25.0,No
+Latvia,Total,6,3,1,1,33.3,No
+Malaysia,Total,36,3,1,1,33.3,No
+Serbia,Total,26,3,0,1,0.0,No
+Uruguay,Total,4,3,0,1,0.0,No
+Bulgaria,Total,14,2,1,1,50.0,No
+Dominican Republic,Total,8,2,1,1,50.0,No
+Egypt,Total,202,2,0,2,0.0,No
+Kazakhstan,Total,7,2,2,0,100.0,No
+Paraguay,Total,2,2,0,2,0.0,No
+Portugal,Total,79,2,0,0,0.0,No
+Puerto Rico,Total,4,2,0,2,0.0,No
+Bolivia,Total,1,1,1,0,100.0,No
+Cuba,Total,2,1,0,1,0.0,No
+Czech Republic,Total,75,1,1,0,100.0,No
+Estonia,Total,6,1,0,1,0.0,No
+Georgia,Total,7,1,0,0,0.0,No
+Guatemala,Total,1,1,0,1,0.0,No
+Jordan,Total,2,1,0,0,0.0,No
+Luxembourg,Total,2,1,0,0,0.0,No
+Macedonia,Total,2,1,0,1,0.0,No
+Mauritius,Total,1,1,0,1,0.0,No
+Mongolia,Total,5,1,1,0,100.0,No
+Peru,Total,16,1,1,0,100.0,No
+Saudi Arabia,Total,12,1,1,0,100.0,No
+St. Kitts and Nevis,Total,1,1,0,0,0.0,No
+Uganda,Total,1,1,0,1,0.0,No
+United Arab Emirates,Total,9,1,0,1,0.0,No
+Algeria,Total,1,0,0,0,,No
+Azerbaijan,Total,1,0,0,0,,No
+Bangladesh,Total,5,0,0,0,,No
+Bosnia and Herzegovina,Total,2,0,0,0,,No
+Cambodia,Total,1,0,0,0,,No
+Cameroon,Total,4,0,0,0,,No
+Croatia,Total,12,0,0,0,,No
+Cyprus,Total,2,0,0,0,,No
+Ethiopia,Total,2,0,0,0,,No
+Greenland,Total,1,0,0,0,,No
+Iraq,Total,12,0,0,0,,No
+Kuwait,Total,7,0,0,0,,No
+Kyrgyz Republic,Total,2,0,0,0,,No
+Lebanon,Total,17,0,0,0,,No
+Lithuania,Total,10,0,0,0,,No
+Malta,Total,1,0,0,0,,No
+Morocco,Total,4,0,0,0,,No
+Nepal,Total,2,0,0,0,,No
+Pakistan,Total,65,0,0,0,,No
+Palestinian Territory,Total,1,0,0,0,,No
+Singapore,Total,19,0,0,0,,No
+Slovakia,Total,22,0,0,0,,No
+Slovenia,Total,4,0,0,0,,No
+Sri Lanka,Total,4,0,0,0,,No
+Syrian Arab Republic,Total,20,0,0,0,,No
+Tunisia,Total,3,0,0,0,,No
+United States Minor Outlying Islands,Total,1,0,0,0,,No

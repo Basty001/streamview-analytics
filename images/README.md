@@ -18,5 +18,12 @@ Se exportan automáticamente al ejecutar el notebook o `src/ejecutar_eda.py`.
 13. Presupuesto, ingresos y distribución del ratio financiero.
 
 
-`dashboard/pagina_1.png` a `dashboard/pagina_3.png` son las capturas de las tres páginas del dashboard final
-(Visión ejecutiva, Gerencia de Adquisición y Decisiones clave), exportadas desde `dashboard/dashboard_final.pdf`.
+`dashboard/pagina_N.png` son las capturas de las páginas del dashboard final (Visión ejecutiva, Gerencia de
+Adquisición, Decisiones clave y, desde la EFT, Marketing), exportadas desde `dashboard/dashboard_final.pdf`.
+
+Productos de la EFT, generados por `src/ejecutar_eft.py`:
+
+- `infografia/infografia_streamview_eft.png` y `.pdf`: infografía ejecutiva en A4, desde `data/decisiones_clave.csv`.
+- `accesibilidad/pagina_N_daltonismo.png`: cada captura del dashboard en visión típica, protanopía, deuteranopía y
+  tritanopía (simulación de Machado et al., 2009). Se regeneran al reemplazar las capturas del dashboard.
+- `accesibilidad/explorador_movil.png`: explorador interactivo en un ancho de celular (390 px).

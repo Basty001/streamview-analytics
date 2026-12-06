@@ -58,3 +58,21 @@ Financiera,roi_x1000000,int64,"revenue/budget x1000000, redondeado; dividir por 
 Financiera,resultado,object,Ingresos superiores/inferiores al presupuesto o Equilibrio
 Financiera,financiero_atipico,object,"Sí si ratio aproximado >100 o <0,01; bandera sin eliminar registro"
 Financiera,monto_financiero_revisar,object,Sí si presupuesto o ingresos positivos son menores a FIN_REVIEW_LIMIT; no prueba de error
+decisiones_clave,orden,int64,"Número de la decisión (1 a 4), mismo orden que la página 3"
+decisiones_clave,pregunta,string,Pregunta de negocio que responde la decisión
+decisiones_clave,decision,string,Decisión recomendada
+decisiones_clave,indicador,string,Indicador que respalda la decisión
+decisiones_clave,valor,float64,"Valor del indicador (porcentaje, nota o popularidad mediana)"
+decisiones_clave,referencia,float64,"Valor de comparación (promedio, otro tipo u otro período)"
+decisiones_clave,valor_texto,string,Valor formateado para tarjetas e infografía
+decisiones_clave,referencia_texto,string,Referencia formateada
+decisiones_clave,titulos_a_revisar,int64,Títulos de alto potencial que cubre la decisión
+decisiones_clave,motivo,string,Por qué: frase con la evidencia
+resumen_pais_tipo,pais,string,"country_main: país único, Coproducción internacional o Sin información"
+resumen_pais_tipo,tipo,string,"Película, Serie o Total"
+resumen_pais_tipo,titulos,int64,Títulos del grupo
+resumen_pais_tipo,evaluables,int64,Títulos con 50 votos o más
+resumen_pais_tipo,alto_potencial,int64,Títulos de alto potencial
+resumen_pais_tipo,alta_nota_baja_pop,int64,Títulos de alta valoración y baja popularidad
+resumen_pais_tipo,tasa_alto_potencial_evaluables_pct,float64,alto_potencial / evaluables × 100
+resumen_pais_tipo,muestra_suficiente,string,Sí si el grupo tiene 50 evaluables o más

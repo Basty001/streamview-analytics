@@ -1,7 +1,9 @@
 # Configuración de Looker Studio
 
-Esta guía documenta cómo está construido el dashboard final (3 páginas) con los CSV corregidos, incluidos los
-cambios que respondieron a la retroalimentación docente. Su exportación está en `dashboard_final.pdf`.
+Esta guía documenta cómo está construido el dashboard con los CSV corregidos, incluidos los cambios que respondieron
+a la retroalimentación docente. Las secciones 1 a 11 describen la versión de EP5/EP6 (3 páginas). **La sección 12
+reúne los cambios de la Evaluación Final Transversal (EFT)**, que llevan el dashboard a 4 páginas; donde una
+instrucción de la sección 12 contradiga a una anterior, manda la sección 12.
 
 ## 1. Actualizar las fuentes
 
@@ -74,7 +76,7 @@ Estilo, Colores de series, en cada gráfico que separe por tipo.
 | Elemento | Color |
 |---|---|
 | Película | Azul `#2563EB` |
-| Serie | Naranja `#F59E0B` |
+| Serie | Naranja `#D97706` (EFT; antes `#F59E0B`, ver sección 12.1) |
 | Alto potencial (solo para esa métrica) | Violeta `#6D28D9` |
 | Gráficos de un solo tipo de dato sin tipo de contenido (países, idiomas) | Azul oscuro `#1E3A8A`, para no confundirlo con Película |
 
@@ -205,3 +207,118 @@ No afirmar una prueba funcional solo a partir de la exportación PDF.
 2. Reemplazar las capturas `images/dashboard/pagina_1.png`, `pagina_2.png` y `pagina_3.png`.
 3. Comprobar que el enlace de [enlace_dashboard.md](enlace_dashboard.md) abre en modo consulta.
 4. Las capturas del informe y del resumen ejecutivo deben salir de la misma versión.
+
+## 12. Cambios de la Evaluación Final Transversal (EFT)
+
+Responden a la retroalimentación de EP5: dar protagonismo a los hallazgos prioritarios y una síntesis visual
+directa de las recomendaciones (comunicación de hallazgos); bajar la densidad de la página de adquisición y
+agrandar los textos (diseño visual); y demostrar la accesibilidad en vez de solo declararla (legibilidad y
+accesibilidad). Las cifras de control salen de `python src/ejecutar_eft.py`.
+
+### 12.1 Paleta corregida (en todas las páginas)
+
+`src/validar_accesibilidad.py` midió el contraste de la paleta de EP3 (resultados en
+`docs/accesibilidad/validacion_accesibilidad.md`):
+
+| Elemento | EP3 | EFT | Motivo |
+|---|---|---|---|
+| Serie (barras, líneas, leyendas) | `#F59E0B` | `#D97706` | 2,15:1 frente al blanco, bajo el mínimo de 3:1 de objetos gráficos; el nuevo tiene 3,19:1 |
+| Barras de contexto (gris) | `#9CA3AF` | `#6B7280` | 2,54:1 → 4,83:1 |
+| Botones de navegación (texto blanco) | `#4285F4` | `#1D4ED8` | 3,56:1 → 6,70:1 (texto normal exige 4,5:1) |
+| Etiquetas de valor sobre barras naranjas | blanco | `#111827` | el blanco sobre naranja no se lee |
+
+Cambiar el color en Estilo, Colores de series, en **cada** gráfico que separe por tipo (páginas 1, 2, 3 y 4).
+Película (`#2563EB`), alto potencial (`#6D28D9`), verde de mercados (`#047857`) y azul oscuro (`#1E3A8A`) no cambian.
+
+### 12.2 Legibilidad en todo el reporte
+
+- Ejes, etiquetas de datos, leyendas y **tablas: 12 pt como mínimo**. Títulos de gráfico 14 pt en negrita. Cifras de KPI 28 pt o más.
+- Texto secundario en `#374151`, nunca en el gris claro por defecto.
+- Etiquetas de valor activas en todas las barras, para que el color no sea la única señal.
+- **Cuadro "Lectura:" bajo cada gráfico** (cuadro de texto de 12 pt, fondo `#EEF2FF`). Es texto real, que leen
+  los lectores de pantalla, y compensa que Looker no permita texto alternativo en los gráficos. Textos:
+
+| Página | Gráfico | Texto del cuadro |
+|---|---|---|
+| 1 | Géneros que predominan | Lectura: Drama lidera en cantidad (8.667 títulos), pero tener más títulos no significa más oportunidades: ver página 2. |
+| 1 | Dónde se concentra la producción | Lectura: EE. UU. reúne 7.760 producciones de un solo país, el triple que Japón (2.585), el segundo. |
+| 1 | Top 5 idiomas | Lectura: el inglés es el idioma original de 13.969 títulos (43,7%); los cinco primeros suman 73,4%. |
+| 1 | Valoración por año | Lectura: las series evaluables tienen mejor nota que las películas en todos los años (7,52 frente a 6,39). |
+| 2 | Tasa de alto potencial por género | Lectura: el 61,3% de las películas animadas evaluables es de alto potencial, el doble del promedio (30,3%). |
+| 2 | Popularidad mediana por año | Lectura: las series de 2016-2019 tienen más popularidad mediana (44,5) que las de 2020-2024 (33,0). 2025 está incompleto. |
+| 2 | Títulos para explorar | Lectura: orden de revisión según los percentiles de nota y popularidad dentro de su tipo; no es una recomendación de compra. |
+| 4 | Títulos por género | Lectura: Drama, Comedy y Animation concentran los títulos bien evaluados con poca visibilidad. |
+
+### 12.3 Página 2, Gerencia de Adquisición: menos densidad
+
+1. **Sacar la tabla "Alta valoración y baja popularidad"** de esta página: pasa a la nueva página 4 (12.5).
+2. La tabla "Títulos para explorar" ocupa la columna derecha completa, con **10 filas** y paginación, y solo 7
+   columnas: N.º, Título, Tipo, Género, País, Valoración y Popularidad. Votos y Puntaje quedan en la descripción
+   emergente.
+3. Formato de la tabla: en Estilo, columnas Valoración y Popularidad → **Mostrar como barra** (barra dentro de la celda,
+   color `#6D28D9`). Así los mejores candidatos se ven sin leer cada cifra (retroalimentación: "algunas tablas requieren
+   una lectura más detallada").
+4. Encabezado de la tabla con fondo `#1E3A8A` y texto blanco; filas alternas `#F3F6FB`.
+
+### 12.4 Página 3, Decisiones clave: síntesis visual arriba
+
+Agregar una **franja de cuatro tarjetas** inmediatamente bajo el título, antes de los cuatro gráficos de respaldo. Cada tarjeta
+es un cuadro de resultados de `content_clean.csv` con **filtro propio del gráfico**, para que la cifra se recalcule si se
+actualizan los datos. Valores en `data/decisiones_clave.csv`:
+
+| N.º | Título de la tarjeta (14 pt, negrita) | Métrica y filtro del cuadro | Valor | Texto bajo la cifra (12 pt) |
+|---|---|---|---:|---|
+| 1 | Animation en películas | Tasa de alto potencial (evaluables); filtro `content_type = Película` y `genre_main = Animation` | 61,3% | Doble del promedio (30,3%) · 528 títulos a revisar |
+| 2 | Series consolidadas | Valoración promedio; filtro `content_type = Serie` | 7,52 | Películas 6,39 · solo 20% con ≥50 votos · 953 candidatas |
+| 3 | Japón y Corea del Sur | Tasa de alto potencial (evaluables); filtro `country_main = Japan` (y segunda cifra para South Korea) | 45,8% / 45,1% | Promedio 30,3% · 711 títulos a revisar |
+| 4 | Series 2016-2019 | Popularidad mediana; filtro `content_type = Serie` y `release_year` entre 2016 y 2019 | 44,5 | 2020-2024: 33,0 · 290 candidatas |
+
+- Cifra en 32 pt, color `#6D28D9` (o `#D97706` en la tarjeta 2) y borde izquierdo de 4 px del mismo color.
+- La frase de decisión (ejemplo: "→ Revisar primero Animation en películas") va en la tarjeta, no repetida en el bloque de abajo:
+  en los bloques inferiores dejar solo el título del gráfico y su "Por qué" de una línea.
+- En el bloque 2 (tres barras pequeñas), agrandar las etiquetas a 12 pt y borrar los textos laterales repetidos;
+  el valor ya está en la barra.
+
+### 12.5 Página 4 nueva: Marketing, títulos para promocionar
+
+El caso semestral espera un dashboard para Marketing (sección 25). Esta página reutiliza `content_clean.csv` y recibe
+la tabla que sale de la página 2.
+
+- Encabezado copiado de la página 2. Título: "Marketing: títulos bien evaluados con poca visibilidad". Pregunta:
+  "¿Qué contenidos deberían destacarse en campañas promocionales?".
+- Filtro de página: `es_alta_nota_baja_pop = 1`. Los cinco filtros comunes y Restablecer, iguales que en las otras páginas.
+- Tarjetas: **Títulos para promocionar** (Cantidad de títulos) = 3.411; **Películas / Series** = 2.758 / 653;
+  **Valoración promedio** = 7,18; **Popularidad mediana** = 9,08 (frente a 22,07 del catálogo).
+- Gráfico: barras horizontales apiladas, cantidad de títulos por `Género principal` y `Tipo de contenido`, top 8.
+  Control: Drama 1.111, Comedy 508, Animation 405, Documentary 366.
+- Tabla: Título, Tipo, Género, País, Año, Valoración (barra), Popularidad y Votos; orden descendente por Votos (10 filas).
+  Control: 1. Fast & Furious 6 (2013), 2. The Wolverine (2013), 3. Fast Five (2011).
+- Nota al pie: "Nota igual o superior a la mediana de su tipo y popularidad inferior a ella, entre títulos con 50 votos o más.
+  Candidatos a campañas, ubicación destacada o recomendación; no implica que vayan a aumentar las reproducciones."
+- Navegación: agregar el botón "Marketing" en las páginas 1, 2 y 3, y en la página 4 los botones "Visión ejecutiva" y "Decisiones clave".
+
+### 12.6 Prueba de filtros e interacciones (obligatoria antes de exportar y antes de la defensa)
+
+`dashboard/pruebas_filtros.csv` trae los valores esperados de los KPIs para 11 combinaciones de filtros. En modo
+consulta, aplicar cada combinación en las páginas 1, 2 y 4 y anotar si coincide:
+
+| Escenario | Títulos | Evaluables | Valoración | Alto potencial | Tasa | Ingresos ÷ costo |
+|---|---:|---:|---:|---:|---:|---:|
+| Sin filtros (Restablecer) | 31.991 | 15.397 | 6,63 | 4.662 | 30,3% | 1,70 |
+| Tipo = Serie | 15.991 | 3.212 | 7,52 | 953 | 29,7% | Sin datos |
+| Película + Animation | 1.117 | 861 | 7,02 | 528 | 61,3% | 1,70 |
+| Película + Animation + 2020-2025 | 500 | 344 | 7,16 | 258 | 75,0% | 1,15 |
+| País = Japan | 2.585 | 1.008 | 7,48 | 462 | 45,8% | 1,70 |
+
+(La tabla completa está en el CSV. La tarjeta financiera solo recibe los filtros de tipo y año.)
+
+Además: (1) clic en una barra de género filtra el resto de la página; (2) Restablecer vuelve a 31.991; (3) los
+botones llevan a la página correcta en las cuatro páginas; (4) los filtros se mantienen al cambiar de página.
+Grabar un video corto (1 a 2 minutos) de esta prueba como respaldo para la defensa, por si falla la conexión.
+
+### 12.7 Exportación EFT
+
+1. Exportar las **4 páginas** a `dashboard/dashboard_final.pdf` y guardar `dashboard_ep3.pdf` con la versión anterior, como registro.
+2. Reemplazar las capturas `images/dashboard/pagina_1.png` a `pagina_4.png`.
+3. Ejecutar `python src/validar_accesibilidad.py` para regenerar las simulaciones de daltonismo con las capturas nuevas.
+4. Probar el enlace en un celular y completar la tabla de pruebas manuales de `docs/accesibilidad/validacion_accesibilidad.md`.

@@ -1,0 +1,21 @@
+elemento,tipo,primer_plano,fondo,contraste,minimo_wcag,resultado
+Texto principal sobre tarjeta blanca,Texto normal,#111827,#FFFFFF,17.74,4.5,Cumple AA
+Texto principal sobre fondo de página,Texto normal,#111827,#F3F6FB,16.38,4.5,Cumple AA
+Notas y advertencias (gris oscuro) sobre blanco,Texto normal,#374151,#FFFFFF,10.31,4.5,Cumple AA
+Gris de ejes de Looker (#6B7280) sobre blanco,Texto normal,#6B7280,#FFFFFF,4.83,4.5,Cumple AA
+Etiqueta blanca sobre barra Película,Texto normal,#FFFFFF,#2563EB,5.17,4.5,Cumple AA
+EP3 · Etiqueta blanca sobre barra Serie (#F59E0B),Texto normal,#FFFFFF,#F59E0B,2.15,4.5,No cumple
+Etiqueta oscura sobre barra Serie,Texto normal,#111827,#D97706,5.57,4.5,Cumple AA
+Etiqueta blanca sobre barra de mercado (verde),Texto normal,#FFFFFF,#047857,5.48,4.5,Cumple AA
+Etiqueta blanca sobre alto potencial (violeta),Texto normal,#FFFFFF,#6D28D9,7.1,4.5,Cumple AA
+Texto blanco sobre encabezado azul oscuro,Texto grande,#FFFFFF,#1E3A8A,10.36,3.0,Cumple AA
+EP3 · Botón de navegación: blanco sobre #4285F4,Texto normal,#FFFFFF,#4285F4,3.56,4.5,No cumple
+EFT · Botón de navegación: blanco sobre azul,Texto normal,#FFFFFF,#1D4ED8,6.7,4.5,Cumple AA
+Barra o línea Película,Objeto gráfico,#2563EB,#FFFFFF,5.17,3.0,Cumple
+EP3 · Barra o línea Serie (#F59E0B),Objeto gráfico,#F59E0B,#FFFFFF,2.15,3.0,"No cumple: reforzar con borde, etiqueta o color más oscuro"
+EFT · Barra o línea Serie,Objeto gráfico,#D97706,#FFFFFF,3.19,3.0,Cumple
+Alto potencial (violeta),Objeto gráfico,#6D28D9,#FFFFFF,7.1,3.0,Cumple
+Mercado destacado (verde),Objeto gráfico,#047857,#FFFFFF,5.48,3.0,Cumple
+Países e idiomas (azul oscuro),Objeto gráfico,#1E3A8A,#FFFFFF,10.36,3.0,Cumple
+EP3 · Barras de contexto (#9CA3AF),Objeto gráfico,#9CA3AF,#FFFFFF,2.54,3.0,"No cumple: reforzar con borde, etiqueta o color más oscuro"
+EFT · Barras de contexto,Objeto gráfico,#6B7280,#FFFFFF,4.83,3.0,Cumple

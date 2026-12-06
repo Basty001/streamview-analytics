@@ -1,0 +1,5 @@
+orden,pregunta,decision,indicador,valor,referencia,valor_texto,referencia_texto,titulos_a_revisar,motivo
+1,¿Qué géneros priorizar?,Revisar primero Animation en películas,"Tasa de alto potencial, películas de Animation",61.3,30.3,"61,3%","promedio 30,3%",528,528 de 861 películas animadas evaluables tienen alto potencial: el doble del promedio.
+2,¿Películas o series?,Sumar series consolidadas (50 votos o más),Valoración promedio de series evaluables,7.52,6.39,"7,52","películas 6,39",953,"Las series tienen mejor nota y 3,3 veces la popularidad mediana, pero solo el 20,1% tiene votos suficientes."
+3,¿Seguir concentrados en EE. UU.?,Explorar catálogos de Japón y Corea del Sur,"Tasa de alto potencial, Japón y Corea del Sur",45.8,30.3,"45,8% y 45,1%","promedio 30,3%",711,"EE. UU. aporta volumen (1.814 candidatos) con una tasa de 31,3%; Japón y Corea del Sur la superan."
+4,¿Solo estrenos recientes?,Revisar también series de 2016 a 2019,"Popularidad mediana, series 2016-2019",44.5,33.0,"44,5","2020-2024: 33,0",290,El catálogo no tan reciente sigue rindiendo: más popularidad mediana que los estrenos 2020-2024.
