@@ -161,9 +161,10 @@ Las 13 figuras se guardan en `images/eda/`. La ejecución por consola también p
 
 ## Paleta
 
-Película `#2563EB` (azul) y Serie `#B45309` (naranja) en todos los productos. En la EFT el naranja pasó de
-`#F59E0B` a `#D97706` y el gris de contexto de `#9CA3AF` a `#6B7280` para cumplir el contraste mínimo de 3:1
-de objetos gráficos (WCAG 2.1, criterio 1.4.11). Además del color, cada tipo se distingue por etiqueta, símbolo
+Película `#2563EB` (azul) y Serie `#B45309` (naranja oscuro) en todos los productos. En la EFT el naranja pasó de
+`#F59E0B` a `#B45309` y el gris de contexto de `#9CA3AF` a `#6B7280` para cumplir el contraste mínimo de 3:1
+de objetos gráficos (WCAG 2.1, criterio 1.4.11); con `#B45309` las etiquetas blancas sobre las barras de series
+alcanzan 5,02:1, sobre el mínimo de 4,5:1 para texto. Además del color, cada tipo se distingue por etiqueta, símbolo
 (círculo o rombo) y trama.
 
 ## Definiciones de segmentos

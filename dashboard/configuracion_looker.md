@@ -76,7 +76,7 @@ Estilo, Colores de series, en cada gráfico que separe por tipo.
 | Elemento | Color |
 |---|---|
 | Película | Azul `#2563EB` |
-| Serie | Naranja `#D97706` (EFT; antes `#F59E0B`, ver sección 12.1) |
+| Serie | Naranja oscuro `#B45309` (EFT; antes `#F59E0B`, ver sección 12.1) |
 | Alto potencial (solo para esa métrica) | Violeta `#6D28D9` |
 | Gráficos de un solo tipo de dato sin tipo de contenido (países, idiomas) | Azul oscuro `#1E3A8A`, para no confundirlo con Película |
 
@@ -222,10 +222,10 @@ accesibilidad). Las cifras de control salen de `python src/ejecutar_eft.py`.
 
 | Elemento | EP3 | EFT | Motivo |
 |---|---|---|---|
-| Serie (barras, líneas, leyendas) | `#F59E0B` | `#D97706` | 2,15:1 frente al blanco, bajo el mínimo de 3:1 de objetos gráficos; el nuevo tiene 3,19:1 |
+| Serie (barras, líneas, leyendas) | `#F59E0B` | `#B45309` | 2,15:1 frente al blanco, bajo el mínimo de 3:1 de objetos gráficos; el nuevo tiene 5,02:1 |
 | Barras de contexto (gris) | `#9CA3AF` | `#6B7280` | 2,54:1 → 4,83:1 |
 | Botones de navegación (texto blanco) | `#4285F4` | `#1D4ED8` | 3,56:1 → 6,70:1 (texto normal exige 4,5:1) |
-| Etiquetas de valor sobre barras naranjas | blanco | `#111827` | el blanco sobre naranja no se lee |
+| Etiquetas de valor sobre barras naranjas | blanco (2,15:1) | blanco (5,02:1) | con el naranja oscuro el blanco cumple el mínimo de 4,5:1; se mantiene una sola regla de etiquetas blancas |
 
 Cambiar el color en Estilo, Colores de series, en **cada** gráfico que separe por tipo (páginas 1, 2, 3 y 4).
 Película (`#2563EB`), alto potencial (`#6D28D9`), verde de mercados (`#047857`) y azul oscuro (`#1E3A8A`) no cambian.
@@ -273,7 +273,7 @@ actualizan los datos. Valores en `data/decisiones_clave.csv`:
 | 3 | Japón y Corea del Sur | Tasa de alto potencial (evaluables); filtro `country_main = Japan` (y segunda cifra para South Korea) | 45,8% / 45,1% | Promedio 30,3% · 711 títulos a revisar |
 | 4 | Series 2016-2019 | Popularidad mediana; filtro `content_type = Serie` y `release_year` entre 2016 y 2019 | 44,5 | 2020-2024: 33,0 · 290 candidatas |
 
-- Cifra en 32 pt, color `#6D28D9` (o `#D97706` en la tarjeta 2) y borde izquierdo de 4 px del mismo color.
+- Cifra en 32 pt, color `#6D28D9` (o `#B45309` en la tarjeta 2) y borde izquierdo de 4 px del mismo color.
 - La frase de decisión (ejemplo: "→ Revisar primero Animation en películas") va en la tarjeta, no repetida en el bloque de abajo:
   en los bloques inferiores dejar solo el título del gráfico y su "Por qué" de una línea.
 - En el bloque 2 (tres barras pequeñas), agrandar las etiquetas a 12 pt y borrar los textos laterales repetidos;

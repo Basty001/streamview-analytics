@@ -20,11 +20,11 @@ DASHBOARD = RAIZ / 'dashboard'
 DOCS = RAIZ / 'docs'
 
 # Paleta única del proyecto (misma asignación que Looker Studio, el informe y la infografía).
-# EFT: el naranja de Serie pasa de #F59E0B a #D97706 y el gris de contexto de #9CA3AF a #6B7280 para
+# EFT: el naranja de Serie pasa de #F59E0B a #B45309 y el gris de contexto de #9CA3AF a #6B7280 para
 # cumplir el contraste mínimo de 3:1 de objetos gráficos (WCAG 1.4.11). Ver src/validar_accesibilidad.py.
 COLORES = {
     'Película': '#2563EB',        # azul
-    'Serie': '#D97706',           # naranja oscuro
+    'Serie': '#B45309',           # naranja oscuro (admite etiquetas blancas, 5,02:1)
     'alto_potencial': '#6D28D9',  # violeta, solo para la métrica de alto potencial
     'neutro': '#1E3A8A',          # azul oscuro: gráficos sin separación por tipo
     'mercado': '#047857',         # verde: tasa por país (página 3)
