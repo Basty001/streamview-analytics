@@ -161,7 +161,7 @@ Las 13 figuras se guardan en `images/eda/`. La ejecución por consola también p
 
 ## Paleta
 
-Película `#2563EB` (azul) y Serie `#D97706` (naranja) en todos los productos. En la EFT el naranja pasó de
+Película `#2563EB` (azul) y Serie `#B45309` (naranja) en todos los productos. En la EFT el naranja pasó de
 `#F59E0B` a `#D97706` y el gris de contexto de `#9CA3AF` a `#6B7280` para cumplir el contraste mínimo de 3:1
 de objetos gráficos (WCAG 2.1, criterio 1.4.11). Además del color, cada tipo se distingue por etiqueta, símbolo
 (círculo o rombo) y trama.
